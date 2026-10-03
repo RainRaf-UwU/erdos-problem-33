@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "marked": "17.0.5",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "page_count": 22,
+  "math_rendering": {
+    "inlineMath": 784,
+    "displayMath": 130,
+    "sections": 18,
+    "mathErrors": [],
+    "adjusted": []
+  },
+  "title_present": true,
+  "paper_is_draft": true,
+  "unresolved_problem_disclosed": true,
+  "abstract_present": true,
+  "formula_error_marker_absent": true,
+  "reference_count": 11,
+  "page_geometry": [
+    {
+      "page": 1,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1677,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 2,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1000,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 3,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 847,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.35
+    },
+    {
+      "page": 4,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1093,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.44
+    },
+    {
+      "page": 5,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1038,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.37
+    },
+    {
+      "page": 6,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1116,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 7,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 924,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 8,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1243,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 9,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1337,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.37
+    },
+    {
+      "page": 10,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1027,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 11,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 725,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.37
+    },
+    {
+      "page": 12,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 905,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.35
+    },
+    {
+      "page": 13,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 989,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 14,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 842,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.35
+    },
+    {
+      "page": 15,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1028,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 16,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 949,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 17,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1021,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 18,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 979,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.37
+    },
+    {
+      "page": 19,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1090,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 20,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1187,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 21,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1211,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.36
+    },
+    {
+      "page": 22,
+      "width_pt": 595.91998,
+      "height_pt": 842.88,
+      "text_characters": 1926,
+      "outside_body_horizontal_margin": 0,
+      "outside_examples": "",
+      "body_min_x": 63.97,
+      "body_max_x": 533.26
+    }
+  ],
+  "visual_review": {
+    "all_pages_reviewed": true,
+    "review_method": "Poppler rasterization, all-page contact sheets, full-resolution title and dense mathematical page inspection",
+    "findings": "No visible clipping, missing formula glyphs, formula-label overlap or broken table rows; repeated headers on the split appendix table."
+  },
+  "scope": "Rendering and finite checks; no proof-assistant certification or novelty certification."
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "q": 8,
+    "no_cover_size": 3,
+    "subsets_checked": 21
+  },
+  {
+    "q": 9,
+    "no_cover_size": 2,
+    "subsets_checked": 8
+  },
+  {
+    "q": 16,
+    "no_cover_size": 5,
+    "subsets_checked": 1365
+  },
+  {
+    "q": 25,
+    "no_cover_size": 2,
+    "subsets_checked": 24
+  },
+  {
+    "q": 32,
+    "no_cover_size": 7,
+    "subsets_checked": 736281
+  }
+]

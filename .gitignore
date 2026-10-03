@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+research/rendering/node_modules/
+research/rendering/package/
+research/rendering/pages/
+research/rendering/contact-*.png
+research/rendering/title-page.png
+research/rendering/dense-page.png
+research/rendering/pdf_text.txt
+research/rendering/pdf_quality_checks.json

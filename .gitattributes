@@ -1,0 +1,7 @@
+research/** -text
+*.pdf binary
+*.zip binary
+*.tgz binary
+README.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
